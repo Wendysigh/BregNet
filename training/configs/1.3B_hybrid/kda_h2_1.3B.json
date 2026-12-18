@@ -1,0 +1,39 @@
+{
+  "architectures": [
+    "KimiLinearH2ForCausalLM"
+  ],
+  "bos_token_id": 1,
+  "eos_token_id": 2,
+  "fuse_cross_entropy": true,
+  "hidden_act": "silu",
+  "hidden_size": 2048,
+  "initializer_range": 0.02,
+  "intermediate_size": 5632,
+  "linear_attn_config": {
+    "head_dim": 64,
+    "num_heads": 32,
+    "short_conv_kernel_size": 4
+  },
+  "max_position_embeddings": 4096,
+  "mla_kv_lora_rank": 512,
+  "mla_layers": [
+    3,
+    7,
+    11,
+    15,
+    19
+  ],
+  "mla_num_heads": 16,
+  "mla_offset": 3,
+  "mla_q_lora_rank": null,
+  "mla_qk_nope_head_dim": 128,
+  "mla_ratio": 4,
+  "mla_v_head_dim": 128,
+  "mla_window_size": null,
+  "model_type": "kimi_linear_h2",
+  "num_attention_heads": 32,
+  "num_hidden_layers": 23,
+  "pad_token_id": 2,
+  "rms_norm_eps": 1e-06,
+  "vocab_size": 32000
+}

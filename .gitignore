@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.DS_Store
+.vscode/
+
+# training / eval outputs
+training/exp/
+training/configs/deepspeed*.yaml
+training/configs/deepspeed*_ds_config.json
+wandb/
+eval_results/
+evals/figure2/LongBench/
+*.log
+*.safetensors
+*.bin
+*.pt

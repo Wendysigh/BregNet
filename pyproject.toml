@@ -1,0 +1,33 @@
+[project]
+name = "bregnet"
+version = "0.1.0"
+description = "BregNet: sparse linear attention via Linearized Bregman Iteration (EMNLP 2026 Findings)"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.5",
+    "triton>=3.0",
+    "transformers>=4.57,<4.58",
+    "datasets>=3.3",
+    "accelerate",
+    "einops",
+    "safetensors",
+]
+
+[project.optional-dependencies]
+train = ["deepspeed", "wandb"]
+eval = ["lm_eval[ruler,longbench]==0.4.9.2", "matplotlib", "pandas"]
+hybrid = ["flash-attn>=2.6"]
+test = ["pytest"]
+
+[project.urls]
+Paper = "https://aclanthology.org/2026.findings-emnlp.2246.pdf"
+Repository = "https://github.com/Wendysigh/BregNet"
+
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["breg_delta_rule*", "gated_breg_delta_rule*", "kda*"]

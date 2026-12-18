@@ -1,0 +1,21 @@
+[project]
+name = "flash-linear-attention"
+version = "0.4.2"
+description = "Fast Triton-based implementations of causal linear attention (snapshot used by BregNet)"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = [
+    "torch",
+    "transformers",
+    "einops",
+]
+
+[project.urls]
+Homepage = "https://github.com/fla-org/flash-linear-attention"
+
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["fla*"]
